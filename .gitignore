@@ -1,0 +1,7 @@
+*
+!.gitignore
+!README.md
+!CHANGELOG.md
+!docs/
+!docs/*.html
+!docs/style.css

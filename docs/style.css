@@ -1,0 +1,24 @@
+*{box-sizing:border-box}
+body{margin:0;background:#f6f7f3;color:#162f39;font:17px/1.65 system-ui,sans-serif}
+header,footer,main{width:min(100% - 36px,960px);margin:auto}
+header,nav,footer{display:flex;align-items:center;gap:12px 22px;flex-wrap:wrap}
+header,footer{justify-content:space-between;padding:24px 0;font-size:14px}
+header{border-bottom:1px solid #ccd7d3}
+a{color:#006358;text-underline-offset:4px}
+header a{font-weight:600;text-decoration:none}
+header a:hover,[aria-current]{text-decoration:underline}
+.brand{font-size:19px;color:#143942;letter-spacing:-.6px}
+main{padding:clamp(28px,6vw,68px) 0}
+article{max-width:740px}
+h1,h2{line-height:1.13;text-wrap:balance;letter-spacing:-.035em}
+h1{font-size:clamp(30px,5vw,52px);margin:14px 0 24px;overflow-wrap:anywhere}
+h2{font-size:24px;margin-top:34px}
+small{font-weight:750;letter-spacing:2px;font-size:12px;text-transform:uppercase}
+.hero{background:#10343e;color:white;border-radius:22px;position:relative;overflow:hidden;padding:clamp(22px,5vw,55px);isolation:isolate}
+.hero small{color:#94e5ca}
+.hero p{max-width:480px}
+.hero svg{position:absolute;right:0;bottom:0;z-index:-1;width:42%}
+.watch{display:inline-block;background:#a4f0cf;color:#10343e;font-weight:700;text-decoration:none;padding:12px 19px;margin-top:14px;border-radius:9px}
+.watch:hover{background:white}
+footer{border-top:1px solid #ccd7d3}
+@media(max-width:850px){.hero svg{display:none}nav{gap:14px}body{font-size:16px}}
